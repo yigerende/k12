@@ -1,0 +1,16 @@
+node_modules/
+dist/
+data/
+json/
+run-logs/
+config.json
+.env
+.env.*
+*.log
+*.db
+*.sqlite
+*.sqlite3
+pool_tokens.txt
+auth/
+**/._*
+*.bak.*
